@@ -1,0 +1,11 @@
+# Arquivos gerados apenas para montagem/testes locais.
+*.obj
+*.lst
+*.map
+*.err
+VELHA.ASM
+VELHA.COM
+node_modules/
+.vercel/
+playwright-report/
+test-results/
