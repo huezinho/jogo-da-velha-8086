@@ -2,7 +2,7 @@
 %“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/F1 2 0 R
 >>
 endobj
 2 0 obj
@@ -12,26 +12,21 @@ endobj
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://github.com/huezinho/jogo-da-velha-8086)
+>> /Border [ 0 0 0 ] /Rect [ 45 767 277.342 783 ] /Subtype /Link /Type /Annot
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/huezinho/jogo-da-velha-8086)
->> /Border [ 0 0 0 ] /Rect [ 60 559 275.22 578 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://huezinho.github.io/jogo-da-velha-8086/)
+>> /Border [ 0 0 0 ] /Rect [ 45 727 268.179 743 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://huezinho.github.io/jogo-da-velha-8086/)
->> /Border [ 0 0 0 ] /Rect [ 60 442 266.89 461 ] /Subtype /Link /Type /Annot
->>
-endobj
-6 0 obj
-<<
-/Annots [ 4 0 R 5 0 R ] /Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
+/Annots [ 3 0 R 4 0 R ] /Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -39,52 +34,51 @@ endobj
 >> /Type /Page
 >>
 endobj
+6 0 obj
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
 7 0 obj
 <<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+/Author (anonymous) /CreationDate (D:20261216232046-03'00') /Creator (anonymous) /Keywords () /ModDate (D:20261216232046-03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (untitled) /Trapped /False
 >>
 endobj
 8 0 obj
 <<
-/Author (Projeto academico de Organizacao de Computadores) /CreationDate (D:20261216231439-03'00') /Creator (anonymous) /Keywords () /ModDate (D:20261216231439-03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Links publicos do repositorio GitHub e do jogo online) /Title (Jogo da Velha - Acesso para avaliacao) /Trapped /False
+/Count 1 /Kids [ 5 0 R ] /Type /Pages
 >>
 endobj
 9 0 obj
 <<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
->>
-endobj
-10 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1685
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 200
 >>
 stream
-Gau0Chf%7-&:W5<EK==dd/51^>bBH_b??aIOLR_6pk>"O8!tX6UmuT+l\?_H=D?6k5s,9hGW'g(n[n8X8-TbVYkVA/!3]ugq4.QH0Y7B5M1jPdR*IHR'ea)-K[IF`3=qKt/K+=`ec>rN$W<;%KO!\n(V'So-$Tf!0/=_D.PqB.(8V]R8>0Q['lK"E*-;=YU`@0Vc%_#k8-L;NanMlj?d:<"O5@SLlY%na0c*fZ_oWUQcd2T<5<Cnd^R/@,$F:\=]g+Lbn8AOV.,kO*+A.d^*Qf>1Ej.Ci_)BnWjH1,[c_UhD$9UM619n.(@),/m92<3R,5;Z0-j89WRXa:=f@pL%=t5m>;m<4t0Lhn-19HXZ<@S$&Nt0,QH(9A>4Jc`.Wb_qNf#AX_\#-.L>f^A,Ui9fh+UXh(5U9in_Z-!>3Bgg2&EWEnQmbjq!\@Ut^iiB:/HWH_AmsuN%RS*eoir2YdF=Eh?t&Gg[Y8*PR"b4H$a?_Gm7hB.hNDl/3m!EGU`lHIV>p_Rk(8h$10+J(<0pS$`G*n7\U^1bct9iL8Y9ZS=Y:Ft1?['/V&k*GPV>Dbp_sN>G%W;)j6!Jc3%:+nE9BtN1^5?b.LZ=o9dY"'Ng:Z%`\l:CAMW4%Beb:Hh%^#dVl?ufm+%"9aQ)SQ*bA#baE<XN,B.)C0%Bi).,jK3JtR1(>5*M_(ABYbPYqYrM7(TZ#cT9Q.A7lcas67qhljq9PKBimY;Zhe\TW#,Z!Zeag.cJ?arN+Zi@WX=+Vr+Zi@dq^,2o/q9->3Xi.W:9)%Bh79B#)5-GGM&VIdG]LKCYE/Sn)U!:4?&D>Lf)m++(6Edi96(Xo.CZRK!1rmRaY7<KR1=0bi^R6AYr;EC+&RNm*QGpcZb`E2Vr'\0QH2':"GlMN/X9<EF/7O-%p(HZo;,tFHbRO<A*?Bk1i.!N9Wcub^>aBKE(VMc+4j&X0pPWNr%=(^^phUF)fGu)[h$'R[+og<2[4Aj@$k,;l<8ZAJi#;o/GkW*PG:E'\ML"BU9e]%^29Aj+@eT6j/kU]I?'J4K`\dQ2cN/(+8[bWd]k<0tQR^C+JUekc_*4scfDaSI@r^N-6WUheF7gj7N6)],<(93-MfHW.IaIL%-#HdAO#@Kp\RVN!V%H]W,Dd68>%H'.[dgu5ELWXaf%(UEGHIIA]q(q'+.6^&UIB\7O=.!%t_hA6])B/Zj\uI:0DFaQO5]7SMs'*d?T`_IiTS!8jm'du4C5.KJU>roqRpk)%,db2WL1W!'8#,lD3@/X4.co+P-9R-+:%IM74k-3.0(3&;\Qc`H5d3tq18W^j*;!jJBl*2*'Dhk5W4kb%hH-:=!)#Img@a%cR=N-HZ0SQ-h\ma`(4g`;ArVF$J-0`-VErHK5Wog[gL*%CNUQ20Glg"-]Vc5rT19C?.>?5Im?a9Dit&<WOdFQV?D8og!Gc%d<P:<8!<c>JXMD5f.rX,hnWD]B$_#E&6`#`j`9.R&O)pZgh_R+l`\b,#l`lZ"7@psrf>Ot/h9u8J/X$Y8o-4CmY.[8g=M"d@dp&5X1BLp"$t\7^b'<9A+\bq@cS<>9*'2WKKm0MaGT53DhdcuHES!A%\f\J%`j\Q#(6'ennj;pB>CX.S]reo]"3+H>Mf]toQYUodROIbHgH2Vn(QuY`[]U"Ohn<cs7d2-pja;Ca:9cMfouK.(rrFDl)eK~>endstream
+GarWr_$YcZ&B=7P:[oGUE-B:X>j3*TWT1XAQ+9Mq;;._A%o'm5b:rj&ILJS2K84_eJ?;*()4WrE?qV8U^eUW'o?[pm@jgY!CD^U1IKQFtY]4oPrQ3Z&fJT2JO9Q*M[eJrSWNp8eGGJ/NPjaKRFn7oLTa^HOO'flVkAdB*F:"oiX7:g&B7@D5T[Bn@BkkX2q>b:Z5f*~>endstream
 endobj
 xref
-0 11
+0 10
 0000000000 65535 f 
 0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000501 00000 n 
-0000000681 00000 n 
-0000000909 00000 n 
-0000000977 00000 n 
-0000001348 00000 n 
-0000001407 00000 n 
+0000000092 00000 n 
+0000000199 00000 n 
+0000000380 00000 n 
+0000000561 00000 n 
+0000000788 00000 n 
+0000000856 00000 n 
+0000001117 00000 n 
+0000001176 00000 n 
 trailer
 <<
 /ID 
-[<01ca98f5d9ab623e2346733e0e955868><01ca98f5d9ab623e2346733e0e955868>]
+[<a2b119482067dc7a4ecd230fdc26dd0c><a2b119482067dc7a4ecd230fdc26dd0c>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 8 0 R
-/Root 7 0 R
-/Size 11
+/Info 7 0 R
+/Root 6 0 R
+/Size 10
 >>
 startxref
-3184
+1466
 %%EOF
