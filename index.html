@@ -3,81 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jogue o Jogo da Velha original em Assembly Intel 8086 no navegador. Dois jogadores ou contra o computador, com código-fonte e documentação disponíveis.">
-  <meta name="theme-color" content="#101b27">
+  <meta name="description" content="Jogo da Velha em Assembly Intel 8086. Jogue com o teclado ou com os controles abaixo da tela.">
+  <meta name="theme-color" content="#070c12">
   <title>Jogo da Velha · Assembly 8086</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101b27'/%3E%3Cpath d='M14 14l15 15m0-15L14 29' stroke='%2361e0c3' stroke-width='5'/%3E%3Ccircle cx='43' cy='43' r='10' fill='none' stroke='%23f0c76b' stroke-width='5'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/js-dos@8.5.4/dist/js-dos.css">
-  <link rel="stylesheet" href="site.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=2">
+  <script src="site.js?v=2" defer></script>
 </head>
 <body>
-  <header class="cabecalho">
-    <a class="marca" href="./" aria-label="Página inicial"><span aria-hidden="true">X<span class="marca-o">O</span></span> Laboratório 8086</a>
-    <a class="link-codigo" href="https://github.com/huezinho/jogo-da-velha-8086" target="_blank" rel="noopener noreferrer">Ver código no GitHub <span aria-hidden="true">↗</span></a>
-  </header>
-
-  <main>
-    <div class="apresentacao">
-      <p class="sobretitulo">ORGANIZAÇÃO DE COMPUTADORES</p>
-      <h1>Um clássico.<br><span>Nove casas. 16 bits.</span></h1>
-      <p class="introducao">Jogo da Velha em Assembly Intel 8086. Escolha um adversário, planeje sua jogada e forme uma sequência de três.</p>
-    </div>
-
-    <div class="area-principal">
-      <section class="console" aria-label="Jogo emulado">
-        <div class="console-barra">
-          <span class="console-nome"><span class="indicador" aria-hidden="true"></span> JOGO DA VELHA</span>
-          <span class="console-formato">8086 / DOS</span>
+  <main class="pagina-jogo">
+    <section class="tela" id="tela" aria-label="Jogo da Velha emulado">
+      <div id="emulador" tabindex="0" aria-label="Tela do jogo. Use as setas, Enter e Esc."></div>
+      <div class="capa" id="capa">
+        <p class="identificacao">ASSEMBLY INTEL 8086</p>
+        <h1 id="capa-titulo">Jogo da Velha</h1>
+        <p id="capa-texto">Use o teclado ou os controles abaixo da tela.</p>
+        <button class="botao-iniciar" id="iniciar" type="button">Iniciar jogo</button>
+      </div>
+    </section>
+    <section class="controles" aria-label="Controles para jogar">
+      <div class="barra-controles">
+        <p class="atalhos"><kbd>Setas</kbd> mover <span>·</span> <kbd>Enter</kbd> jogar / nova partida <span>·</span> <kbd>Esc</kbd> menu</p>
+        <div class="acoes">
+          <button id="reiniciar" type="button" disabled title="Reinicia o programa e zera o placar">Reiniciar programa</button>
+          <button id="tela-cheia" type="button" disabled>Tela cheia</button>
         </div>
-        <div class="tela" id="tela">
-          <div id="emulador" tabindex="0" aria-label="Tela do jogo. Use as setas, Enter e Esc."></div>
-          <div class="capa" id="capa">
-            <div class="mini-tabuleiro" aria-hidden="true"><span class="xis">X</span><span></span><span class="bola">O</span><span></span><span class="xis">X</span><span></span><span class="bola">O</span><span></span><span class="xis">X</span></div>
-            <h2 id="capa-titulo">Sua próxima jogada começa aqui.</h2>
-            <p id="capa-texto">Abra o jogo e escolha uma opção no menu.</p>
-            <button class="botao-iniciar" id="iniciar" type="button">Iniciar jogo <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="teclado-virtual">
+        <div class="grupo-menu" aria-label="Opções do menu">
+          <span class="legenda">MENU</span>
+          <div class="botoes-menu">
+            <button type="button" data-tecla="49" title="Jogador contra jogador; escolher X" disabled>1</button>
+            <button type="button" data-tecla="50" title="Jogador contra computador; escolher O" disabled>2</button>
+            <button type="button" data-tecla="51" title="Como jogar" disabled>3</button>
+            <button type="button" data-tecla="52" title="Sair" disabled>4</button>
           </div>
         </div>
-        <div class="console-rodape">
-          <p id="estado" role="status" aria-live="polite">Pronto para iniciar</p>
-          <div class="acoes">
-            <button id="reiniciar" type="button" disabled title="Recomeça o programa e zera o placar">Reiniciar programa</button>
-            <button id="tela-cheia" type="button" disabled>Tela cheia <span aria-hidden="true">⛶</span></button>
-          </div>
+        <div class="teclado-setas" aria-label="Mover a seleção">
+          <button type="button" class="seta-cima" data-tecla="265" aria-label="Cima" disabled>↑</button>
+          <button type="button" data-tecla="263" aria-label="Esquerda" disabled>←</button>
+          <button type="button" data-tecla="264" aria-label="Baixo" disabled>↓</button>
+          <button type="button" data-tecla="262" aria-label="Direita" disabled>→</button>
         </div>
-      </section>
-
-      <aside class="instrucoes" aria-label="Instruções e controles">
-        <p class="sobretitulo">COMO JOGAR</p>
-        <h2>Três em linha.<br>Você já sabe o caminho.</h2>
-        <p>No menu do jogo, pressione <kbd>1</kbd> para dois jogadores ou <kbd>2</kbd> para desafiar o computador.</p>
-        <dl class="lista-controles">
-          <div><dt><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></dt><dd>Mover a seleção</dd></div>
-          <div><dt><kbd>Enter</kbd></dt><dd>Confirmar a jogada</dd></div>
-          <div><dt><kbd>Esc</kbd></dt><dd>Voltar ao menu</dd></div>
-        </dl>
-        <p class="dica">X sempre começa. Contra o computador, você pode escolher X ou O. Ao terminar uma partida, Enter inicia a revanche e mantém o placar.</p>
-        <details class="controles-toque">
-          <summary>Usar controles na tela</summary>
-          <div class="teclado-menu" aria-label="Opções de menu"><button type="button" data-tecla="49" disabled>1</button><button type="button" data-tecla="50" disabled>2</button><button type="button" data-tecla="51" disabled>3</button><button type="button" data-tecla="52" disabled>4</button></div>
-          <div class="teclado-setas" aria-label="Direções"><button type="button" class="seta-cima" data-tecla="265" aria-label="Cima" disabled>↑</button><button type="button" data-tecla="263" aria-label="Esquerda" disabled>←</button><button type="button" data-tecla="264" aria-label="Baixo" disabled>↓</button><button type="button" data-tecla="262" aria-label="Direita" disabled>→</button></div>
-          <div class="teclado-confirmar"><button type="button" data-tecla="257" disabled>Enter</button><button type="button" data-tecla="256" disabled>Esc</button></div>
-        </details>
-      </aside>
-    </div>
-
-    <section class="sobre" aria-labelledby="sobre-titulo">
-      <div><p class="sobretitulo">POR DENTRO DO PROJETO</p><h2 id="sobre-titulo">O Assembly está em jogo.</h2><p>O navegador executa o programa DOS original em um emulador. Tabuleiro, regras, computador, cores e placar são implementados no código Assembly.</p></div>
-      <div class="arquivos">
-        <a href="JogoDaVelha.asm" download><span>Código-fonte <small>Assembly 8086 · .asm</small></span><span aria-hidden="true">↓</span></a>
-        <a href="JogoDaVelha.com" download><span>Executável original <small>DOS · 3.528 bytes</small></span><span aria-hidden="true">↓</span></a>
-        <a href="https://github.com/huezinho/jogo-da-velha-8086/blob/master/Explicacao.md" target="_blank" rel="noopener noreferrer"><span>Material de estudo <small>Fluxo, procedimentos e apresentação</small></span><span aria-hidden="true">↗</span></a>
+        <div class="teclado-confirmar">
+          <button type="button" class="confirmar" data-tecla="257" disabled>Enter</button>
+          <button type="button" data-tecla="256" disabled>Esc</button>
+        </div>
+        <p id="estado" role="status" aria-live="polite">Pronto para iniciar</p>
       </div>
     </section>
   </main>
-
-  <footer><span>Assembly Intel 8086 · Projeto acadêmico</span><span>Emulação por <a href="https://js-dos.com/" target="_blank" rel="noopener noreferrer">js-dos / DOSBox</a></span></footer>
-  <noscript>Ative o JavaScript para executar o emulador, ou baixe o arquivo JogoDaVelha.com e abra em um emulador DOS.</noscript>
+  <noscript>Ative o JavaScript para jogar no navegador.</noscript>
 </body>
 </html>

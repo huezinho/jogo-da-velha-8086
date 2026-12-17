@@ -7,3 +7,4 @@
 *.js text eol=lf
 *.com binary
 *.jsdos binary
+*.pdf binary

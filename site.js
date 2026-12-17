@@ -125,7 +125,7 @@ async function iniciarJogo() {
       lang: "en",
       imageRendering: "pixelated",
       renderBackend: "canvas",
-      renderAspect: "4/3",
+      renderAspect: "Fit",
       mouseCapture: false,
       autoSave: false,
       quickSave: false,
